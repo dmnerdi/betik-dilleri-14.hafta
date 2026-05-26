@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>What Can JavaScript Do?</h2>
+
+<p>JavaScript can change HTML attribute values.</p>
+
+<p>In this case JavaScript changes the value of the src (source) attribute of an image.</p>
+
+<button onclick="document.getElementById('myImage').src='kedii.jpg'">Turn on the light</button>
+
+<img id="myImage" src="kopek.jpg" style="width:100px">
+
+<button onclick="document.getElementById('myImage').src='kopek.jpg'">Turn off the light</button>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>My First JavaScript</h1>
+
+<button type="button" onclick="document.getElementById('demo').innerHTML = Date()">
+Click me to display Date and Time.</button>
+
+<p id="demo"></p>
+
+</body>
+</html> 
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>What Can JavaScript Do?</h2>
+
+<p id="demo">JavaScript can change the style of an HTML element.</p>
+
+<button type="button" onclick="document.getElementById('demo').style.fontSize='35px'">Yazıyı büyüt</button>
+<button type="button" onclick="document.getElementById('demo').style.fontSize='15px'">Yazıyı küçült</button>
+
+</body>
+</html> 
+
+
+arr=['nihal,'nergis','melek','batur'];
+for(var i=0 ; i<arr.lenght;i++){
+alert(arr[i]);
+}
+
+
+
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Functions</h1>
+<h2>The setTimeout() Method</h2>
+
+<p>Wait 3 seconds (3000 milliseconds) for this page to change.</p>
+
+<h2 id="demo"></h2>
+
+<script>
+setTimeout(myFunction, 3000);
+
+
+function myFunction() {
+const deneme = ['Nihal','Nergis','Melek','Batur'];
+for (let i = 0; i < deneme.length; i++){
+
+	document.getElementById("demo").innerHTML = "I love You "+ [deneme];
+    }
+    }
+</script>
+
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Functions</h1>
+<h2>The setTimeout() Method</h2>
+
+<p>Wait 3 seconds (3000 milliseconds) for this page to change.</p>
+
+<h2 id="demo"></h2>
+
+<script>
+setTimeout(myFunction, 3000);
+
+
+function myFunction() {
+const deneme = ['Nihal','Nergis','Melek','Batur'];
+for (let i = 0; i < deneme.length; i++){
+	for (let j = 0; j < i.length; j++){
+	document.getElementById("demo").innerHTML = "I love You "+ [deneme];
+    }
+    }
+    }
+</script>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Functions</h1>
+<h2>The setTimeout() Method</h2>
+
+<p>Wait 3 seconds (3000 milliseconds) for this page to change.</p>
+
+<h2 id="demo"></h2>
+
+<script>
+setInterval(myFunction, 3000);
+function myFunction() {
+var deneme = ['Nihal','Nergis','Melek','Batur'];
+for (let i = 0; i < deneme.length; i++){	
+	document.getElementById("demo").innerHTML = "I love You "+ [deneme];
+    }
+ }
+ 
+
+</script>
+</body>
+</html>
+
+
